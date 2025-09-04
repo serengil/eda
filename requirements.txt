@@ -1,0 +1,9 @@
+git+https://github.com/serengil/deepface.git
+python-dotenv
+tqdm
+psycopg2
+gunicorn
+Flask
+Flask-Cors
+kafka-python
+flask-kafka==0.0.3
