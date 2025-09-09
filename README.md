@@ -1,4 +1,4 @@
-# EDA - Event Driven Architecture
+# EDA - Event Driven Architecture with Python, Flask and Kafka
 
 This educational repo adopts event driven architecture in python, flask and kafka.
 
