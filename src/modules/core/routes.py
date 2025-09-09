@@ -58,7 +58,7 @@ def analyze_extracted_face(input_args):
             face=event["encoded_face"],
             shape=event["shape"],
         )
-        return {"status": "ok", "message": "retrieving repos asyncly"}, 200
+        return {"status": "ok", "message": "single face analyzed"}, 200
     except Exception as err:  # pylint: disable=broad-exception-caught
         container.logger.error(
             f"Exception while analyzing single face - {err}"
